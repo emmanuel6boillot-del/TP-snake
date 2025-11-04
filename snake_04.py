@@ -52,7 +52,7 @@ while running:
                 direction=(1,0)
     
     def damier():
-        c=255
+        c=130
         for i in range(30):
             for j in range(30):
                 # les coordonnées de rectangle que l'on dessine
